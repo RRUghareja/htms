@@ -1,0 +1,16 @@
+{
+  "name": "hrms-saas",
+  "version": "1.0.0",
+  "description": "Enterprise Multi-Tenant SaaS HRMS with AI & Automation",
+  "main": "index.js",
+  "scripts": {
+    "dev:backend": "cd backend && npm run dev",
+    "dev:hr-portal": "cd frontend/hr-portal && npm start",
+    "dev:employee-portal": "cd frontend/employee-portal && npm start",
+    "install:all": "npm install && cd backend && npm install && cd ../frontend/hr-portal && npm install && cd ../employee-portal && npm install"
+  },
+  "keywords": ["hrms", "saas", "multi-tenant", "ai", "automation"],
+  "author": "",
+  "license": "ISC"
+}
+
